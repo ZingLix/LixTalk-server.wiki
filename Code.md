@@ -14,3 +14,8 @@
 # 8 Pull Offine Msg
 
 # 9 Common Message
+
+|Code|Description|
+|:---:|:---:|
+|1|common text message|
+
